@@ -1,7 +1,7 @@
 {
   "name": "@elodias/recade",
   "version": "0.1.0",
-  "description": "Atteste ce que tu as construit — sans faire sortir une ligne de code.",
+  "description": "Atteste ce que tu as construit, sans faire sortir une ligne de code.",
   "license": "MIT",
   "author": "Elodias ADIMOU <olouwagnon@gmail.com>",
   "repository": {

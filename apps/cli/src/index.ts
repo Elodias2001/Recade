@@ -76,7 +76,7 @@ const program = new Command();
 
 program
   .name("recade")
-  .description("Atteste ce que tu as construit — sans faire sortir une ligne de code.")
+  .description("Atteste ce que tu as construit, sans faire sortir une ligne de code.")
   .version(VERSION);
 
 program

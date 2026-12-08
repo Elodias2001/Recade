@@ -134,7 +134,7 @@ reconstruit en ~10 ms.
 | Commande | Effet |
 |---|---|
 | `pnpm build` | Construit le CLI (`apps/cli/dist`) |
-| `pnpm test` | Vitest — 94 tests : 37 pour le CLI, 57 pour le site |
+| `pnpm test` | Vitest, 122 tests : 43 pour le CLI, 79 pour le site |
 | `pnpm type-check` | `tsc --noEmit`, mode strict |
 | `pnpm build:docs` | Régénère `docs/*.html` depuis les `.md` |
 | `pnpm build:og` | Régénère les vignettes de partage (exige un Chromium) |

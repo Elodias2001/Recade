@@ -1,6 +1,6 @@
 # Récade
 
-> Atteste ce que tu as construit — sans faire sortir une ligne de code.
+> Atteste ce que tu as construit, sans faire sortir une ligne de code.
 
 CLI local qui transforme un dépôt Git — **y compris privé, y compris sous NDA** —
 en attestation de contribution **vérifiable**, sans qu'aucun contenu ne quitte
